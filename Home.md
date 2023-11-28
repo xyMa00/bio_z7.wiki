@@ -1,5 +1,5 @@
 # Ressac: Res base single-cell ATAC-seq clustering
-![](https://github.com/xyMa00/bio_z7/blob/main/Ressac/wiki/png/RES_ATACseq_model.png)
+[[png/RES_ATACseq_model.png]]
 
 ## Installation  
 
