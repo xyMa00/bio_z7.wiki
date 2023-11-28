@@ -12,19 +12,11 @@ Get started with downloaded scATAC-seq data **Forebrain** [[Download]](http://zh
 -->
 Get started with downloaded scATAC-seq data **Forebrain**
 ## Run SCALE (command line)  
-<!---
-```
-SCALE.py -d Forebrain/data.txt -k 8 --impute
-```
--->
     SCALE.py -d find_genes_adata_forebrain_11236.h5ad -k 8 --impute
 or
-<!---
-```
-SCALE.py -d Forebrain/data.txt -k 8 --binary
-```
--->
+
     SCALE.py -d find_genes_adata_forebrain_11236.h5ad -k 8 --binary
+
 input_dir is **Forebrain**  
 all results are saved in default output dir **output/**
 
@@ -45,15 +37,15 @@ all results are saved in default output dir **output/**
 
 kmeans:
 
-![](https://github.com/xyMa00/bio_z7/blob/main/Ressac/wiki/png/tsne_kmeans_res_ATd_find_genes_adata_forebrain_11236_002.png)
+[[png/tsne_kmeans_res_ATd_find_genes_adata_forebrain_11236_002.png]]
 
 leiden:
 
-![](https://github.com/xyMa00/bio_z7/blob/main/Ressac/wiki/png/tsne_leiden_res_ATd_find_genes_adata_forebrain_11236_002.png)
+[[png/tsne_leiden_res_ATd_find_genes_adata_forebrain_11236_002.png]]
 
 louvain:
 
-![](https://github.com/xyMa00/bio_z7/blob/main/Ressac/wiki/png/tsne_louvain_res_ATd_find_genes_adata_forebrain_11236_002.png)
+[[png/tsne_louvain_res_ATd_find_genes_adata_forebrain_11236_002.png]]
 
 ### feature
 <!---
