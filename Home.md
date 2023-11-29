@@ -1,4 +1,4 @@
-# Ressac: Res base single-cell ATAC-seq clustering
+# Ressac: Resnet based single-cell ATAC-seq clustering
 [[png/RES_ATACseq_model.png]]
 
 ## Installation  
